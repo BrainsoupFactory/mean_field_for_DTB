@@ -11,7 +11,7 @@ def calculate_degree():
     single_voxel_size = 2500
     n_region = 378
     degree = 500
-    brain_file = h5py.File(r".\projects\dtb\data\DTB_3_res_2mm_Region_Data_Perpared_Feb07_24.mat", "r")
+    brain_file = h5py.File(r".\data\DTB_3_res_2mm_Region_Data_Perpared_Feb07_24.mat", "r")
     # brain_file = h5py.File(
     #     r'/public/home/ssct004t/project/wangjiexiang/criticality_test/JFFengdata/DTB_3_res_2mm_Region_Data_Perpared_Feb07_24.mat')
     sc = np.array(brain_file['Region_Streamline'])
