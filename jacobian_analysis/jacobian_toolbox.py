@@ -530,7 +530,7 @@ def modal_decomposition_two_source_regions(j=0,j2=180,n=4, T=1000, timestep=1, s
     for kk in range(n):
         k = (kk+1)*2 # count conjugate pairs
         #p = ja.reconstruct_response(j=j,k=k) 
-        e=ja.reconstruct_envelope_two_source_regions(gamma_indx=gamma_indx,j=j,k=k)
+        e=ja.reconstruct_envelope_two_source_regions(gamma_indx=gamma_indx,j=j,j2=j2,k=k)
 
         peaktime[:,kk+1], risetime[:,kk+1], decaytime[:,kk+1], peakvalue[:,kk+1] = ja.get_timescales(e)
 
@@ -825,7 +825,7 @@ def plot_eigdecomp_timescales_pathways_response_func(pathway='visual', num_modes
     print('{}/{}. Elapsed time {} min'.format(0,n, elapsed_time))    
     for kk in range(n):
         k = (kk+1)*2 # count conjugate pairs
-        e=ja.reconstruct_envelope_two_source_regions(gamma_indx=gamma_indx,j=j,k=k)
+        e=ja.reconstruct_envelope_two_source_regions(gamma_indx=gamma_indx,j=j,j2=j2,k=k)
 
         response_env[:,:,kk+1] = e
         peaktime[:,kk+1], risetime[:,kk+1], decaytime[:,kk+1], peakvalue[:,kk+1] = ja.get_timescales(e)
