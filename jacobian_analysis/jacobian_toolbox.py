@@ -853,7 +853,7 @@ def plot_eigdecomp_timescales_pathways_response_func(pathway='visual', num_modes
                 plt.gca().spines[['top', 'right','bottom']].set_visible(False)                
                 plt.tick_params(axis='x',which='both',bottom=False,labelbottom=False)
             else:
-                plt.xlabel('Timescale (ms)')
+                plt.xlabel('Time (ms)')
                 plt.gca().spines[['top', 'right']].set_visible(False)
             plt.legend([region_name],frameon=False,handlelength=0,handletextpad=0,markerfirst=False,loc='upper right')
             plt.xlim([1,1e4])            
@@ -878,7 +878,7 @@ def plot_eigdecomp_timescales_pathways_response_func(pathway='visual', num_modes
                 plt.gca().spines[['top', 'right','bottom']].set_visible(False)                
                 plt.tick_params(axis='x',which='both',bottom=False,labelbottom=False)
             else:
-                plt.xlabel('Timescale (ms)')
+                plt.xlabel('Time (ms)')
                 plt.gca().spines[['top', 'right']].set_visible(False)
             plt.legend([region_name],frameon=False,handlelength=0,handletextpad=0,markerfirst=False,loc='upper right')
             plt.xlim([1,1e4])            
